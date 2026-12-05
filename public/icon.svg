@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#C2483D" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path d="M32 4 56 18v28L32 60 8 46V18z" fill="#1A2440"/>
+  <path d="M32 12 49 22v20L32 52 15 42V22z" fill="#F3C843"/>
+  <path d="M32 32 49 22v20L32 52z" fill="url(#h)"/>
+</svg>

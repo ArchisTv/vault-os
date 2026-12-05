@@ -1,0 +1,121 @@
+{
+  "port": 4517,
+  "idleMinutes": 20,
+
+  "sectors": [
+    { "id": "services",   "label": "Services",              "match": ["services", "cleaning", "repair", "consulting"] },
+    { "id": "selling",    "label": "Selling products",      "match": ["selling", "retail", "e-commerce", "shop", "packaging", "products"] },
+    { "id": "production", "label": "Production and printing", "match": ["production", "printing", "manufacturing"] },
+    { "id": "trade",      "label": "Import and trade",      "match": ["import", "sourcing", "trade", "wholesale", "export"] },
+    { "id": "farming",    "label": "Farming and food",      "match": ["farming", "agriculture", "food", "garden"] },
+    { "id": "transport",  "label": "Cars and transport",    "match": ["automotive", "car", "transport", "logistics"] },
+    { "id": "home",       "label": "Home and construction", "match": ["home", "construction", "renovation", "furniture"] },
+    { "id": "digital",    "label": "Digital and online",    "match": ["digital", "online", "software", "web"] },
+    { "id": "beauty",     "label": "Health and beauty",     "match": ["health", "beauty", "wellness"] },
+    { "id": "events",     "label": "Tourism and events",    "match": ["tourism", "events", "hospitality"] }
+  ],
+
+  "coverage": [
+    { "id": "roles",     "label": "Roles",     "types": ["profession"] },
+    { "id": "skills",    "label": "Skills",    "types": ["skill"] },
+    { "id": "research",  "label": "Research",  "types": ["doc", "source", "book", "news"] },
+    { "id": "decisions", "label": "Decisions", "types": ["thinking"] },
+    { "id": "howto",     "label": "How-tos",   "types": ["instruction"] },
+    { "id": "prompts",   "label": "Prompts",   "types": ["prompt"] },
+    { "id": "problems",  "label": "Problems",  "types": ["problem"] },
+    { "id": "fixes",     "label": "Fixes",     "types": ["fix"] },
+    { "id": "wins",      "label": "Wins",      "types": ["achievement"] },
+    { "id": "plans",     "label": "Plans",     "types": ["plan"] }
+  ],
+
+  "businessParts": ["What it is", "Stage and goals", "Numbers", "Roles needed", "Playbook", "Decisions", "Open problems", "Wins"],
+
+  "chat": {
+    "model": "",
+    "permissionMode": "acceptEdits"
+  },
+
+  "advisor": {
+    "model": ""
+  },
+
+  "markets": {
+    "enabled": true,
+    "companiesFile": "companies.json",
+    "maxSymbols": 50,
+    "quoteMinutes": 15,
+    "sentimentMinutes": 60,
+    "retryMinutes": 30,
+    "pauseMs": 500
+  },
+
+  "news": {
+    "refreshMinutes": 10,
+    "maxAgeDays": 4,
+    "maxPerSection": 150,
+    "maxItems": 1200,
+    "analyzeBatch": 40,
+    "model": "sonnet",
+    "sections": [
+      { "id": "baltics",        "label": "Latvia and Baltics" },
+      { "id": "europe",         "label": "Europe" },
+      { "id": "north-america",  "label": "North America" },
+      { "id": "latin-america",  "label": "Latin America" },
+      { "id": "asia-pacific",   "label": "Asia-Pacific" },
+      { "id": "mideast-africa", "label": "Middle East and Africa" },
+      { "id": "markets",        "label": "World markets" }
+    ],
+    "feeds": [
+      { "id": "lsm",        "section": "baltics", "name": "LSM",            "url": "https://www.lsm.lv/rss/" },
+      { "id": "lsm-en",     "section": "baltics", "name": "LSM English",    "url": "https://eng.lsm.lv/rss/" },
+      { "id": "delfi",      "section": "baltics", "name": "Delfi",          "url": "https://www.delfi.lv/rss/index.xml" },
+      { "id": "db",         "section": "baltics", "name": "Dienas Bizness", "url": "https://www.db.lv/rss" },
+      { "id": "lrt-en",     "section": "baltics", "name": "LRT English",    "url": "https://www.lrt.lt/en/news-in-english?rss" },
+      { "id": "g-estonia",  "section": "baltics", "name": "Google News",    "query": "Estonia", "edition": "en-US" },
+      { "id": "g-cleaning", "section": "baltics", "name": "Google News",    "query": "ķīmiskā tīrīšana" },
+      { "id": "g-packaging","section": "baltics", "name": "Google News",    "query": "iepakojums" },
+      { "id": "g-import",   "section": "baltics", "name": "Google News",    "query": "imports Ķīna muita" },
+
+      { "id": "bbc-europe", "section": "europe", "name": "BBC Europe",      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml" },
+      { "id": "euronews",   "section": "europe", "name": "Euronews",        "query": "site:euronews.com when:2d", "edition": "en-US" },
+      { "id": "dw-europe",  "section": "europe", "name": "DW Europe",       "url": "https://rss.dw.com/rdf/rss-en-eu" },
+      { "id": "politico-eu","section": "europe", "name": "Politico Europe", "url": "https://www.politico.eu/feed/" },
+
+      { "id": "bbc-us",     "section": "north-america", "name": "BBC US and Canada", "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml" },
+      { "id": "npr",        "section": "north-america", "name": "NPR",               "url": "https://feeds.npr.org/1001/rss.xml" },
+      { "id": "cbc",        "section": "north-america", "name": "CBC",               "url": "https://www.cbc.ca/webfeed/rss/rss-topstories" },
+
+      { "id": "bbc-latam",  "section": "latin-america", "name": "BBC Latin America",   "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml" },
+      { "id": "mercopress", "section": "latin-america", "name": "MercoPress",          "url": "https://en.mercopress.com/rss" },
+      { "id": "batimes",    "section": "latin-america", "name": "Buenos Aires Times", "url": "https://www.batimes.com.ar/feed" },
+
+      { "id": "bbc-asia",   "section": "asia-pacific", "name": "BBC Asia",             "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml" },
+      { "id": "scmp",       "section": "asia-pacific", "name": "South China Morning Post", "url": "https://www.scmp.com/rss/91/feed" },
+      { "id": "japantimes", "section": "asia-pacific", "name": "The Japan Times",      "url": "https://www.japantimes.co.jp/feed/" },
+      { "id": "abc-au",     "section": "asia-pacific", "name": "ABC News Australia",   "url": "https://www.abc.net.au/news/feed/51120/rss.xml" },
+      { "id": "cna",        "section": "asia-pacific", "name": "CNA",                  "url": "https://www.channelnewsasia.com/rssfeeds/8395986" },
+
+      { "id": "bbc-me",     "section": "mideast-africa", "name": "BBC Middle East", "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml" },
+      { "id": "bbc-africa", "section": "mideast-africa", "name": "BBC Africa",      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml" },
+      { "id": "aljazeera",  "section": "mideast-africa", "name": "Al Jazeera",      "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+      { "id": "allafrica",  "section": "mideast-africa", "name": "AllAfrica",       "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf" },
+
+      { "id": "cnbc-top",   "section": "markets", "name": "CNBC",          "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html" },
+      { "id": "cnbc-biz",   "section": "markets", "name": "CNBC Business", "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html" },
+      { "id": "marketwatch","section": "markets", "name": "MarketWatch",   "url": "https://feeds.marketwatch.com/marketwatch/topstories/" },
+      { "id": "bbc-biz",    "section": "markets", "name": "BBC Business",  "url": "https://feeds.bbci.co.uk/news/business/rss.xml" }
+    ],
+    "topics": [
+      { "business": "Furniture and Car Cleaning",
+        "keywords": ["tīrīšan", "mēbel", "dīvān", "matrač", "paklāj", "uzkopšan", "auto salon", "cleaning", "upholster", "detailing"] },
+      { "business": "Custom Printed Packaging",
+        "keywords": ["iepakoj", "apdruk", "drukāšan", "tipogrāf", "Ķīn", "import", "muit", "tarif", "packaging", "printing", "China", "Chinese", "customs", "tariff"] },
+      { "business": "*", "label": "All businesses",
+        "keywords": ["PVN", "VID", "VAT", "nodokl", "nodokļ", "minimālā alga", "minimālo algu", "uzņēmēj", "mazo uzņēm", "mikrouzņēm", "degviel", "small business", "fuel price"] }
+    ],
+    "lexicon": {
+      "positive": ["izaugsm", "rekord", "atbalst", "uzvar", "investīcij", "jaunas darba vietas", "uzlabo", "atvieglojum", "veiksm", "sasniedz", "apbalvo", "ziedo", "palīdz", "atklāj jaun", "growth", "record", "support", "wins", "won", "invest", "improv", "award", "success", "boost", "relief"],
+      "negative": ["krīz", "kritum", "zaudēj", "bankrot", "maksātnespēj", "avārij", "ugunsgrēk", "noziedz", "krāpš", "sankcij", "inflācij", "sadārdz", "cenas pieaug", "cenu kāpum", "atlaiž", "atlaist", "streik", "=karš", "karadarbīb", "uzbruk", "nogalin", "bojā", "cietuš", "aizturēt", "apcietin", "nelegāl", "deficīt", "trūkst", "skandāl", "korupc", "pārkāp", "crisis", "decline", "loss", "bankrupt", "insolven", "accident", "fire", "crime", "fraud", "sanction", "inflation", "layoff", "strike", "=war", "attack", "killed", "dead", "injur", "arrest", "illegal", "deficit", "shortage", "scandal", "corrupt"]
+    }
+  }
+}

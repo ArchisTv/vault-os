@@ -1,0 +1,118 @@
+{
+  "about": "YouTube channels Vault OS may read, with the evidence for each. Scores 0-2 on four tests: identity (who is behind it, verifiable), record (a track record and data behind the claims), coverage (independent coverage or citations), sponsorship (transparency about who pays). The bar: identity 2, sponsorship at least 1, total at least 6 of 8. Below the bar a channel is never read. 'checked' says what was actually verified on that date; 'general knowledge' marks what was not checked against a source then. Checked 2026-11-23.",
+  "bar": { "identity": 2, "sponsorship": 1, "total": 6 },
+  "channels": [
+    {
+      "id": "UCLvnJL8htRR1T9cbSccaoVw", "name": "Aswath Damodaran", "topics": ["markets", "finance"],
+      "identity": { "score": 2, "why": "Professor of Finance at NYU Stern; the videos embedded on his own blog are from this channel.", "source": "https://pages.stern.nyu.edu/~adamodar/" },
+      "record": { "score": 2, "why": "Publishes his valuation data sets and the models behind his views on his NYU site.", "source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html" },
+      "coverage": { "score": 2, "why": "His data and valuations are widely cited in the financial press and textbooks (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "University lectures and his own analysis; no sponsors seen in the channel's recent titles.", "source": null },
+      "checked": "2026-11-23: channel feed answers (15 videos, newest 2026-11-19); YouTube's oEmbed for a video on aswathdamodaran.blogspot.com names this channel."
+    },
+    {
+      "id": "UCDXTQ8nWmx_EhZ2v-kp7QxA", "name": "Ben Felix", "topics": ["markets", "finance"],
+      "identity": { "score": 2, "why": "Portfolio manager at PWL Capital; the Rational Reminder podcast site he co-hosts links this channel (youtube.com/benfelixcsi).", "source": "https://rationalreminder.ca/" },
+      "record": { "score": 2, "why": "Videos rest on cited academic research on investing (general knowledge).", "source": null },
+      "coverage": { "score": 1, "why": "Known in the evidence-based investing community; independent coverage not checked.", "source": null },
+      "sponsorship": { "score": 2, "why": "States his employer; no paid product placement (general knowledge).", "source": null },
+      "checked": "2026-11-23: channel feed answers (newest 2026-10-18); rationalreminder.ca links youtube.com/benfelixcsi, which resolves to this channel id."
+    },
+    {
+      "id": "UCIYhr3JsLYfKkCM7-W5B6DA", "name": "IMF", "topics": ["markets", "trade", "finance"],
+      "identity": { "score": 2, "why": "The International Monetary Fund's own channel (its long-standing youtube.com/user/imf name resolves to it).", "source": "https://www.imf.org/" },
+      "record": { "score": 2, "why": "Official body; its outlooks and data are public (World Economic Outlook).", "source": "https://www.imf.org/en/Publications/WEO" },
+      "coverage": { "score": 2, "why": "Its forecasts are reported by every major news agency (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "Public institution; no sponsors.", "source": null },
+      "checked": "2026-11-23: channel feed answers (newest 2026-11-20); youtube.com/user/imf and @IMF both resolve to this id. imf.org's front page does not link it in its static HTML, and imf.org refuses automated reading of the WEO page (HTTP 403)."
+    },
+    {
+      "id": "UCAzhpt9DmG6PnHXjmJTvRGQ", "name": "Federal Reserve", "topics": ["markets", "finance"],
+      "identity": { "score": 2, "why": "The US central bank's channel, linked from federalreserve.gov.", "source": "https://www.federalreserve.gov/" },
+      "record": { "score": 2, "why": "Official statements, press conferences and data.", "source": "https://www.federalreserve.gov/monetarypolicy.htm" },
+      "coverage": { "score": 2, "why": "Its decisions are reported worldwide (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "Public institution; no sponsors.", "source": null },
+      "checked": "2026-11-23: federalreserve.gov links youtube.com/federalreserve, which resolves to this id; feed answers."
+    },
+    {
+      "id": "UCXB8fM4VyQubRu3UVGhd3wA", "name": "European Central Bank", "topics": ["markets", "finance"],
+      "identity": { "score": 2, "why": "The ECB's channel, linked from ecb.europa.eu.", "source": "https://www.ecb.europa.eu/" },
+      "record": { "score": 2, "why": "Official monetary policy statements and press conferences.", "source": "https://www.ecb.europa.eu/press/press_conference/html/index.en.html" },
+      "coverage": { "score": 2, "why": "Its decisions set the euro's interest rates and are reported widely (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "Public institution; no sponsors.", "source": null },
+      "checked": "2026-11-23: ecb.europa.eu links youtube.com/user/ecbeuro, which resolves to this id; feed answers."
+    },
+    {
+      "id": "UCCmVXb9AgjK4p3ma7I9j42Q", "name": "Latvijas Banka", "topics": ["markets", "finance", "fraud"],
+      "identity": { "score": 2, "why": "Latvia's central bank and financial supervisor, linked from bank.lv.", "source": "https://www.bank.lv/" },
+      "record": { "score": 2, "why": "Official; also publishes the warnings about unlicensed providers Vault OS reads.", "source": "https://www.bank.lv/darbibas-jomas/klientu-aizsardziba/uzmanies-no-krapniekiem" },
+      "coverage": { "score": 2, "why": "Reported by LSM, Delfi and others (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "Public institution; no sponsors.", "source": null },
+      "checked": "2026-11-23: bank.lv links youtube.com/user/LatvijasBanka, which resolves to this id; feed answers (newest 2026-11-19)."
+    },
+    {
+      "id": "UCR-Ja1yBcjkhuQblxnroZJg", "name": "OECD", "topics": ["trade", "finance"],
+      "identity": { "score": 2, "why": "The OECD's own channel (@OECD).", "source": "https://www.oecd.org/" },
+      "record": { "score": 2, "why": "Publishes the data behind its reports (OECD Data Explorer).", "source": "https://data-explorer.oecd.org/" },
+      "coverage": { "score": 2, "why": "Its surveys of member economies, Latvia included, are widely cited (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "Intergovernmental body; no sponsors.", "source": null },
+      "checked": "2026-11-23: @OECD resolves to this id; feed answers (newest 2026-11-19). oecd.org's static HTML does not link it."
+    },
+    {
+      "id": "UCGwuxdEeCf0TIA2RbPOj-8g", "name": "Stanford Graduate School of Business", "topics": ["small business", "finance"],
+      "identity": { "score": 2, "why": "Stanford GSB's channel, linked from gsb.stanford.edu.", "source": "https://www.gsb.stanford.edu/" },
+      "record": { "score": 1, "why": "Talks by faculty and founders; the claims are the speakers' own, not always backed by data.", "source": null },
+      "coverage": { "score": 2, "why": "A leading business school (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "The school's own events; no paid placement seen.", "source": null },
+      "checked": "2026-11-23: gsb.stanford.edu links youtube.com/stanfordbusiness, which resolves to this id; feed answers."
+    },
+    {
+      "id": "UCWo4IA01TXzBeGJJKWHOG9g", "name": "Harvard Business Review", "topics": ["small business"],
+      "identity": { "score": 2, "why": "HBR's channel (its long-standing youtube.com/user/HarvardBusiness name resolves to it).", "source": "https://hbr.org/" },
+      "record": { "score": 1, "why": "Edited management articles; often opinion from practitioners and academics.", "source": null },
+      "coverage": { "score": 2, "why": "Widely cited management magazine (general knowledge).", "source": null },
+      "sponsorship": { "score": 1, "why": "Runs sponsored content on its site, labelled as such (general knowledge, not checked on the channel).", "source": null },
+      "checked": "2026-11-23: youtube.com/user/HarvardBusiness resolves to this id; feed answers. hbr.org's static HTML does not link it."
+    },
+    {
+      "id": "UC4a-Gbdw7vOaccHmFo40b9g", "name": "Khan Academy", "topics": ["finance", "small business"],
+      "identity": { "score": 2, "why": "The non-profit Khan Academy's channel (youtube.com/user/khanacademy).", "source": "https://www.khanacademy.org/" },
+      "record": { "score": 2, "why": "Structured courses in economics, finance and accounting basics.", "source": "https://www.khanacademy.org/economics-finance-domain" },
+      "coverage": { "score": 2, "why": "Widely used and reported education non-profit (general knowledge).", "source": null },
+      "sponsorship": { "score": 2, "why": "Non-profit; names its funders.", "source": null },
+      "checked": "2026-11-23: youtube.com/user/khanacademy resolves to this id; feed answers. Most videos are not about business, so only business and finance titles are kept."
+    },
+    {
+      "id": "UCR7VVdoKrOVyX5UjtsTlhew", "name": "ISSA Media", "topics": ["cleaning"],
+      "identity": { "score": 2, "why": "ISSA, the worldwide cleaning industry organisation; issa.com links this channel (youtube.com/c/ISSAMediaTV).", "source": "https://www.issa.com/" },
+      "record": { "score": 2, "why": "Runs cleaning-industry education and certification programmes (its own site).", "source": "https://www.issa.com/" },
+      "coverage": { "score": 1, "why": "The industry's main trade body; independent coverage not checked.", "source": null },
+      "sponsorship": { "score": 1, "why": "A members' association: supplier members and products are featured, so treat product mentions as promotion.", "source": null },
+      "checked": "2026-11-23: issa.com links youtube.com/c/ISSAMediaTV, which resolves to this id; feed answers (newest 2026-11-19)."
+    },
+    {
+      "id": "UCMlfvZg87EtSegSdLZ-Dhxw", "name": "Packaging Europe", "topics": ["packaging"],
+      "identity": { "score": 2, "why": "The trade publication's channel, linked from packagingeurope.com.", "source": "https://packagingeurope.com/" },
+      "record": { "score": 1, "why": "Industry news and interviews; claims are mostly the companies' own.", "source": null },
+      "coverage": { "score": 0, "why": "No independent coverage or citations found.", "source": null },
+      "sponsorship": { "score": 2, "why": "Labels sponsored content on its site (\"Sponsored by …\").", "source": "https://packagingeurope.com/" },
+      "checked": "2026-11-23: packagingeurope.com links @PackagingEurope, which resolves to this id. Total 5: below the bar until independent coverage is found."
+    },
+    {
+      "id": "UCFCEuCsyWP0YkP3CZ3Mr01Q", "name": "The Plain Bagel", "topics": ["markets", "finance"],
+      "identity": { "score": 1, "why": "Run by Richard Coffin, who states he is a CFA charterholder; the credential was not checked in the CFA Institute's directory.", "source": "https://www.theplainbagel.com/" },
+      "record": { "score": 2, "why": "Explains finance with cited sources (general knowledge).", "source": null },
+      "coverage": { "score": 1, "why": "Not checked.", "source": null },
+      "sponsorship": { "score": 2, "why": "Discloses sponsored segments (general knowledge).", "source": null },
+      "checked": "2026-11-23: feed answers; YouTube's oEmbed for a video on theplainbagel.com names this channel. Below the bar: identity is self-stated."
+    },
+    {
+      "id": "UCASM0cgfkJxQ1ICmRilfHLw", "name": "\"Patrick Boyle\" (@PBoyle)", "topics": ["markets"],
+      "identity": { "score": 0, "why": "This @PBoyle channel (about 24K subscribers) could not be matched to Patrick Boyle's own site; it may not be his. Lookalike channels are a common scam pattern.", "source": null },
+      "record": { "score": 0, "why": "Not checked, because identity failed.", "source": null },
+      "coverage": { "score": 0, "why": "Not checked.", "source": null },
+      "sponsorship": { "score": 0, "why": "Not checked.", "source": null },
+      "checked": "2026-11-23: left out on purpose, as an example of the identity test."
+    }
+  ]
+}
